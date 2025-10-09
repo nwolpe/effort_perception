@@ -1,1 +1,1 @@
-Analysis code for effort perception psychophysics experiment.
+Data and analysis code for effort perception psychophysics experiment.
